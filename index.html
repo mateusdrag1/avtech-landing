@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Av Tech Solutions | Desenvolvimento de Software e Consultoria em TI |
+      Natal - RN
+    </title>
+    <meta
+      name="description"
+      content="Av Tech Solutions oferece desenvolvimento de software sob medida e consultoria em TI para empresas em Natal-RN. Soluções inovadoras, seguras e escaláveis. CNPJ: 60.937.907/0001-03"
+    />
+    <meta
+      name="keywords"
+      content="desenvolvimento de software, consultoria TI, software sob medida, programação, sistemas personalizados, Natal RN, tecnologia, inovação"
+    />
+    <meta name="author" content="Av Tech Solutions" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="pt-BR" />
+    <meta name="revisit-after" content="7 days" />
+    <meta name="rating" content="general" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://avtech.mattlabz.com.br" />
+    <meta
+      property="og:title"
+      content="Av Tech Solutions | Desenvolvimento de Software e Consultoria em TI"
+    />
+    <meta
+      property="og:description"
+      content="Transformamos ideias em soluções de software inovadoras. Desenvolvimento sob medida e consultoria especializada em TI para empresas de todos os portes."
+    />
+    <meta property="og:image" content="" />
+    <meta property="og:site_name" content="Av Tech Solutions" />
+    <meta property="og:locale" content="pt_BR" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="" />
+    <meta
+      property="twitter:title"
+      content="Av Tech Solutions | Desenvolvimento de Software e Consultoria em TI"
+    />
+    <meta
+      property="twitter:description"
+      content="Transformamos ideias em soluções de software inovadoras. Desenvolvimento sob medida e consultoria especializada em TI."
+    />
+    <meta property="twitter:image" content="" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Av Tech Solutions",
+        "alternateName": "Av Desenvolvimento de Software LTDA",
+        "description": "Desenvolvimento de software sob medida e consultoria em tecnologia da informação",
+        "url": "",
+        "telephone": "+5584996810859",
+        "email": "arthurviniciusgcs@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Professor Fontes Galvao, 718",
+          "addressLocality": "Natal",
+          "addressRegion": "RN",
+          "postalCode": "59020-140",
+          "addressCountry": "BR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -5.7945,
+          "longitude": -35.211
+        },
+        "openingHours": "Mo-Fr 08:00-18:00",
+        "priceRange": "$",
+        "paymentAccepted": "Cash, Credit Card, Bank Transfer",
+        "currenciesAccepted": "BRL",
+        "areaServed": {
+          "@type": "State",
+          "name": "Rio Grande do Norte"
+        },
+        "serviceType": "Software Development, IT Consulting",
+        "founder": {
+          "@type": "Person",
+          "name": "Arthur Vinicius Gomes Cardoso dos Santos"
+        },
+        "foundingDate": "2025-05-21",
+        "legalName": "Av Desenvolvimento de Software LTDA",
+        "taxID": "60.937.907/0001-03",
+        "vatID": "60937907000103"
+      }
+    </script>
+
+    <link rel="canonical" href="" />
+    <meta name="theme-color" content="#1e40af" />
+    <meta name="msapplication-TileColor" content="#1e40af" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Av Tech Solutions" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background-color: #f8f9fa;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* Header */
+      header {
+        background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        color: white;
+        padding: 20px 0;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+
+      .logo {
+        font-size: 2rem;
+        font-weight: bold;
+        letter-spacing: -1px;
+      }
+
+      .nav {
+        display: flex;
+        gap: 30px;
+      }
+
+      .nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        transition: opacity 0.3s;
+        cursor: pointer;
+      }
+
+      .nav a:hover {
+        opacity: 0.8;
+      }
+
+      /* Hero Section */
+      .hero {
+        background: linear-gradient(135deg, #1e40af 0%, #2563eb 100%);
+        color: white;
+        padding: 80px 0;
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-size: 3.5rem;
+        margin-bottom: 20px;
+        font-weight: 700;
+      }
+
+      .hero p {
+        font-size: 1.25rem;
+        margin-bottom: 30px;
+        opacity: 0.9;
+      }
+
+      .hero-subtitle {
+        font-size: 1.1rem;
+        background: rgba(255, 255, 255, 0.1);
+        padding: 10px 20px;
+        border-radius: 25px;
+        display: inline-block;
+        margin-top: 20px;
+      }
+
+      /* Sections */
+      section {
+        padding: 80px 0;
+      }
+
+      .section-title {
+        text-align: center;
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        color: #1e40af;
+        font-weight: 600;
+      }
+
+      .section-subtitle {
+        text-align: center;
+        font-size: 1.1rem;
+        margin-bottom: 50px;
+        color: #6b7280;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      /* Mission Section */
+      .mission {
+        background: white;
+      }
+
+      .mission-content {
+        background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        padding: 40px;
+        border-radius: 15px;
+        text-align: center;
+        border-left: 5px solid #3b82f6;
+      }
+
+      .mission-text {
+        font-size: 1.2rem;
+        line-height: 1.8;
+        color: #374151;
+        font-style: italic;
+      }
+
+      /* About Section */
+      .about {
+        background: #f8f9fa;
+      }
+
+      .about-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+        margin-top: 40px;
+      }
+
+      .about-card {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        transition: transform 0.3s;
+      }
+
+      .about-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .about-card h3 {
+        color: #1e40af;
+        margin-bottom: 15px;
+        font-size: 1.3rem;
+      }
+
+      /* Services Section */
+      .services {
+        background: white;
+      }
+
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+      }
+
+      .service-card {
+        background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+        padding: 40px 30px;
+        border-radius: 15px;
+        text-align: center;
+        border-top: 4px solid #3b82f6;
+        transition: transform 0.3s;
+      }
+
+      .service-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .service-icon {
+        font-size: 3rem;
+        margin-bottom: 20px;
+      }
+
+      .service-card h3 {
+        color: #1e40af;
+        margin-bottom: 15px;
+        font-size: 1.4rem;
+      }
+
+      /* Values Section */
+      .values {
+        background: #f8f9fa;
+      }
+
+      .values-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+      }
+
+      .value-card {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        transition: transform 0.3s;
+      }
+
+      .value-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .value-icon {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+        color: #3b82f6;
+      }
+
+      .value-card h3 {
+        color: #1e40af;
+        margin-bottom: 10px;
+        font-size: 1.2rem;
+      }
+
+      /* Contact Section */
+      .contact {
+        background: linear-gradient(135deg, #1e40af 0%, #2563eb 100%);
+        color: white;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+        margin-top: 40px;
+      }
+
+      .contact-card {
+        background: rgba(255, 255, 255, 0.1);
+        padding: 30px;
+        border-radius: 15px;
+        backdrop-filter: blur(10px);
+      }
+
+      .contact-card h3 {
+        margin-bottom: 20px;
+        font-size: 1.3rem;
+      }
+
+      .contact-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 15px;
+        gap: 10px;
+      }
+
+      .contact-item strong {
+        min-width: 80px;
+      }
+
+      .contact-item a {
+        color: white;
+        text-decoration: none;
+      }
+
+      .contact-item a:hover {
+        text-decoration: underline;
+      }
+
+      /* Footer */
+      footer {
+        background: #111827;
+        color: white;
+        padding: 40px 0 20px;
+      }
+
+      .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        margin-bottom: 30px;
+      }
+
+      .footer-section h3 {
+        margin-bottom: 20px;
+        color: #3b82f6;
+      }
+
+      .footer-bottom {
+        text-align: center;
+        padding-top: 20px;
+        border-top: 1px solid #374151;
+        opacity: 0.8;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .header-content {
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        .nav {
+          gap: 20px;
+        }
+
+        .hero h1 {
+          font-size: 2.5rem;
+        }
+
+        .hero p {
+          font-size: 1.1rem;
+        }
+
+        .section-title {
+          font-size: 2rem;
+        }
+
+        section {
+          padding: 60px 0;
+        }
+      }
+
+      /* Scroll smooth */
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <div class="logo">Av Tech Solutions</div>
+          <nav class="nav">
+            <a href="#inicio">Início</a>
+            <a href="#missao">Missão</a>
+            <a href="#sobre">Quem Somos</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#contato">Fale Comigo</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+      <div class="container">
+        <h1>Av Tech Solutions</h1>
+        <p>Transformando ideias em soluções de software inovadoras</p>
+        <div class="hero-subtitle">
+          Desenvolvimento de Software • Consultoria em TI
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section id="missao" class="mission">
+      <div class="container">
+        <h2 class="section-title">Nossa Missão</h2>
+        <div class="mission-content">
+          <p class="mission-text">
+            Capacitar organizações de todos os portes a transformarem suas
+            operações e alcançarem seus objetivos de negócio por meio de
+            soluções de software sob medida, inovadoras e de alta qualidade,
+            promovendo agilidade, escalabilidade e segurança, bem como um
+            atendimento próximo e colaborativo que fomenta o sucesso de nossos
+            clientes e o crescimento sustentável.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+      <div class="container">
+        <h2 class="section-title">Quem Somos</h2>
+        <p class="section-subtitle">
+          Conheça a Av Tech Solutions e nossa trajetória no desenvolvimento de
+          soluções tecnológicas
+        </p>
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>Nossa História</h3>
+            <p>
+              Fundada em maio de 2025, a Av Tech Solutions nasceu com o
+              propósito de oferecer soluções de software personalizadas para
+              empresas que buscam inovação e eficiência em seus processos.
+            </p>
+          </div>
+          <div class="about-card">
+            <h3>Dados Corporativos</h3>
+            <p>
+              <strong>Razão Social:</strong> Av Desenvolvimento de Software LTDA
+            </p>
+            <p><strong>CNPJ:</strong> 60.937.907/0001-03</p>
+            <p><strong>Porte:</strong> Micro Empresa</p>
+            <p><strong>Situação:</strong> Ativa</p>
+          </div>
+          <div class="about-card">
+            <h3>Nosso Diferencial</h3>
+            <p>
+              Oferecemos um atendimento próximo e colaborativo, desenvolvendo
+              soluções sob medida que realmente atendem às necessidades
+              específicas de cada cliente.
+            </p>
+          </div>
+          <div class="about-card">
+            <h3>Localização</h3>
+            <p><strong>Endereço:</strong> Rua Professor Fontes Galvao, 718</p>
+            <p><strong>Bairro:</strong> Tirol</p>
+            <p><strong>Cidade:</strong> Natal - RN</p>
+            <p><strong>CEP:</strong> 59020-140</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos" class="services">
+      <div class="container">
+        <h2 class="section-title">Nossos Serviços</h2>
+        <p class="section-subtitle">
+          Soluções tecnológicas personalizadas para impulsionar o seu negócio
+        </p>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">💻</div>
+            <h3>Desenvolvimento de Software</h3>
+            <p>
+              Criamos sistemas e aplicações sob medida, utilizando as melhores
+              tecnologias do mercado para atender às necessidades específicas do
+              seu negócio.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🎯</div>
+            <h3>Consultoria em TI</h3>
+            <p>
+              Oferecemos consultoria especializada para otimizar seus processos
+              tecnológicos, implementar melhores práticas e orientar decisões
+              estratégicas.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values">
+      <div class="container">
+        <h2 class="section-title">Nossos Valores</h2>
+        <p class="section-subtitle">
+          Os pilares que guiam nossa atuação e relacionamento com clientes
+        </p>
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-icon">🚀</div>
+            <h3>Inovação</h3>
+            <p>
+              Buscamos constantemente as mais modernas tecnologias e
+              metodologias para entregar soluções de vanguarda.
+            </p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">⭐</div>
+            <h3>Qualidade</h3>
+            <p>
+              Comprometemo-nos com a excelência em cada projeto, garantindo
+              resultados que superem expectativas.
+            </p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">🤝</div>
+            <h3>Transparência</h3>
+            <p>
+              Mantemos comunicação clara e honesta em todas as etapas do
+              projeto, construindo relações de confiança.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="contact">
+      <div class="container">
+        <h2 class="section-title">Fale Comigo</h2>
+        <p class="section-subtitle">
+          Entre em contato para discutir como podemos ajudar seu negócio
+        </p>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Informações de Contato</h3>
+            <div class="contact-item">
+              <strong>📧 Email:</strong>
+              <a href="mailto:arthurviniciusgcs@gmail.com"
+                >arthurviniciusgcs@gmail.com</a
+              >
+            </div>
+            <div class="contact-item">
+              <strong>📱 Telefone:</strong>
+              <a href="tel:+5584996810859">(84) 99681-0859</a>
+            </div>
+            <div class="contact-item">
+              <strong>💬 WhatsApp:</strong>
+              <a href="https://wa.me/5584996810859" target="_blank"
+                >(84) 99681-0859</a
+              >
+            </div>
+          </div>
+          <div class="contact-card">
+            <h3>Endereço</h3>
+            <div class="contact-item">
+              <strong>📍 Local:</strong>
+              <span>Rua Professor Fontes Galvao, 718</span>
+            </div>
+            <div class="contact-item">
+              <strong>🏢 Bairro:</strong>
+              <span>Tirol</span>
+            </div>
+            <div class="contact-item">
+              <strong>🌆 Cidade:</strong>
+              <span>Natal - RN</span>
+            </div>
+            <div class="contact-item">
+              <strong>📮 CEP:</strong>
+              <span>59020-140</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Av Tech Solutions</h3>
+            <p>
+              Transformando ideias em soluções de software inovadoras, com foco
+              na excelência e no sucesso dos nossos clientes.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h3>Contato</h3>
+            <p>📧 arthurviniciusgcs@gmail.com</p>
+            <p>📱 (84) 99681-0859</p>
+            <p>📍 Natal - RN</p>
+          </div>
+          <div class="footer-section">
+            <h3>Informações Legais</h3>
+            <p><strong>CNPJ:</strong> 60.937.907/0001-03</p>
+            <p>
+              <strong>Razão Social:</strong> Av Desenvolvimento de Software LTDA
+            </p>
+            <p><strong>Optante pelo Simples Nacional</strong></p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Av Tech Solutions - Todos os direitos reservados</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Smooth scrolling para links de navegação
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start',
+            });
+          }
+        });
+      });
+
+      // Animação de entrada dos cards ao fazer scroll
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px',
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, observerOptions);
+
+      // Aplicar animação aos cards
+      document
+        .querySelectorAll('.about-card, .service-card, .value-card')
+        .forEach((card) => {
+          card.style.opacity = '0';
+          card.style.transform = 'translateY(20px)';
+          card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+          observer.observe(card);
+        });
+
+      // Destacar link ativo na navegação
+      window.addEventListener('scroll', () => {
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav a[href^="#"]');
+
+        let currentSection = '';
+        sections.forEach((section) => {
+          const sectionTop = section.offsetTop - 100;
+          if (window.scrollY >= sectionTop) {
+            currentSection = section.getAttribute('id');
+          }
+        });
+
+        navLinks.forEach((link) => {
+          link.style.opacity =
+            link.getAttribute('href').substring(1) === currentSection
+              ? '1'
+              : '0.8';
+        });
+      });
+    </script>
+  </body>
+</html>
